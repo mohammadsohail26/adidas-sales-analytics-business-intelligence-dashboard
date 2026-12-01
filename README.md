@@ -65,19 +65,19 @@ The following analyses were performed:
 
 ### Monthly Total Sales Over Years
 
-![Monthly Total Sales](Images/Monthly_Total_Sales_Over_Years.png)
+![Monthly Total Sales](images/Monthly_Total_Sales_Over_Years.png)
 
 ### Top Selling Product Category
 
-![Top Selling Product Category](Images/Top_Selling_Product_Category.png)
+![Top Selling Product Category](images/Top_Selling_Product_Category.png)
 
 ### Total Sales by Region
 
-![Total Sales by Region](Images/Total_Sales_by_Region.png)
+![Total Sales by Region](images/Total_Sales_by_Region.png)
 
 ### Sales by Region and State
 
-![Sales by Region and State](Images/Treemap_Sales_by_Region_and_State.png)
+![Sales by Region and State](images/Treemap_Sales_by_Region_and_State.png)
 
 ## Key Business Insights
 
@@ -92,18 +92,18 @@ The following analyses were performed:
 ```text
 Adidas Sales Analytics and Business Intelligence Dashboard/
 │
-├── Data/
+├── data/
 │   └── Adidas.xlsx
 │
-├── Images/
-│   ├── Adidas_Logo.png
+├── images/
+│   ├── Adidas_Logo.jpg
 │   ├── Monthly_Total_Sales_Over_Years.png
 │   ├── Top_Selling_Product_Category.png
 │   ├── Total_Sales_by_Region.png
 │   └── Treemap_Sales_by_Region_and_State.png
 │
-├── Notebooks/
-│   └── Adidas Sales EDA.ipynb
+├── notebooks/
+│   └── adidas-sales-eda.ipynb
 │
 └── README.md
 ```
@@ -112,7 +112,7 @@ Adidas Sales Analytics and Business Intelligence Dashboard/
 
 1. Clone or download this repository.
 2. Install the required Python libraries.
-3. Open the Jupyter Notebook inside the `Notebooks` folder.
+3. Open the Jupyter Notebook inside the `notebooks` folder.
 4. Run the notebook cells to explore the analysis and visualizations.
 
 ## Conclusion
